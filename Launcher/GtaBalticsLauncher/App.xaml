@@ -1,0 +1,10 @@
+<Application x:Class="GtaBalticsLauncher.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="MainWindow.xaml">
+  <Application.Resources>
+    <SolidColorBrush x:Key="PanelBrush" Color="#17191D"/>
+    <SolidColorBrush x:Key="MutedBrush" Color="#A7ABB3"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#D92D35"/>
+  </Application.Resources>
+</Application>
